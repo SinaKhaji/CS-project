@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated point clouds and meshes
+results/out/
+*.ply
+
+# Downloaded / large datasets (only the README is tracked)
+data/*
+!data/README-data.txt
+
+# External tools (e.g. openMVS builds)
+tools/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

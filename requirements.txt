@@ -1,2 +1,8 @@
-numpy
-open3d
+numpy==2.5.5
+open3d==0.20.0
+pillow==13.0.0
+matplotlib==3.11.2
+plotly==7.2.0
+ipykernel==7.4.0
+nbconvert==7.17.2
+nbformat==5.11.1
