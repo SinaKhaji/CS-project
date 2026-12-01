@@ -17,7 +17,8 @@ def view(samples):
 
 def load_bunny(dir):
     mesh = o3d.io.read_triangle_mesh(o3d.data.BunnyMesh(data_root=dir).path)
-    mesh.translate(-mesh.get_axis_aligned_bounding_box().get_center())   # render_views looks at the origin
+    # bunny is off center so we move it to the center
+    mesh.translate(-mesh.get_axis_aligned_bounding_box().get_center()) 
     return mesh
 
 def texture(P):
